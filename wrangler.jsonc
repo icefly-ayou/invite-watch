@@ -13,6 +13,13 @@
     // 发信邮箱的 SMTP 服务器。QQ 邮箱是 smtp.qq.com，163 是 smtp.163.com
     "SMTP_HOST": "smtp.163.com"
   },
+  "env": {
+    "preview": {
+      "kv_namespaces": [
+        { "binding": "STATE", "id": "154d8a3a6cc941978e9f0f419b8143b4" }
+      ]
+    }
+  },
   // 每 3 分钟检测一次
   "triggers": { "crons": ["*/3 * * * *"] }
 }
