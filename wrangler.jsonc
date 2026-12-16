@@ -16,7 +16,11 @@
   "previews": {
     "kv_namespaces": [
       { "binding": "STATE", "id": "154d8a3a6cc941978e9f0f419b8143b4" }
-    ]
+    ],
+    "vars": {
+      "INVITE": "https://discord.gg/elysianhorizon",
+      "SMTP_HOST": "smtp.163.com"
+    }
   },
   // 每 3 分钟检测一次
   "triggers": { "crons": ["*/3 * * * *"] }
