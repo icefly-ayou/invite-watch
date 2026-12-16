@@ -63,7 +63,7 @@ async function checkRelay(env, code) {
 async function sendMail(env, subject, text) {
   const mailer = await WorkerMailer.connect({
     credentials: { username: env.MAIL_USER, password: env.MAIL_PASS },
-    authType: 'plain',
+    authType: 'login',
     host: env.SMTP_HOST || 'smtp.qq.com',
     port: 465,
     secure: true,
